@@ -1,0 +1,135 @@
+/*
+ * LISA Design Tokens
+ * Muji Style — 日式有機極簡主義
+ * Tailwind CSS v4 @theme syntax
+ */
+
+@theme {
+  /* ========================================
+     Colors — Base
+     ======================================== */
+  --color-white: #FFFFFF;
+  --color-cream: #FAF8F5;
+  --color-muji-white: #F5F0EB;
+  --color-warm-grey-100: #EDEAE6;
+  --color-warm-grey-200: #E2DFDB;
+  --color-muji-linen: #D4CFC9;
+  --color-warm-grey-400: #B0AAA3;
+  --color-warm-grey-500: #8C8680;
+  --color-warm-grey-600: #6B6560;
+  --color-muji-charcoal: #4A4A4A;
+  --color-charcoal-dark: #333333;
+  --color-ink: #1A1A1A;
+
+  /* ========================================
+     Colors — Status
+     ======================================== */
+  --color-status-pending: #D4A84B;
+  --color-status-pending-text: #8B6F2A;
+  --color-status-progress: #6B8EC4;
+  --color-status-progress-text: #3D5A8A;
+  --color-status-completed: #7BA67D;
+  --color-status-completed-text: #4A6E4C;
+  --color-status-critical: #C45C5C;
+  --color-muji-red: #C45C5C;
+
+  /* ========================================
+     Colors — Functional Backgrounds
+     ======================================== */
+  --color-bg-success: #F0F5F0;
+  --color-bg-warning: #F8F4EB;
+  --color-bg-error: #F8F0F0;
+  --color-bg-info: #EFF3F8;
+
+  /* ========================================
+     Typography — Font Family
+     ======================================== */
+  --font-family-sans: 'Helvetica Neue', 'Noto Sans TC', sans-serif;
+  --font-family-mono: 'SF Mono', 'Fira Code', monospace;
+
+  /* ========================================
+     Typography — Font Size
+     ======================================== */
+  --font-size-h1: 28px;
+  --font-size-h2: 22px;
+  --font-size-h3: 18px;
+  --font-size-body: 15px;
+  --font-size-small: 13px;
+  --font-size-caption: 11px;
+
+  /* ========================================
+     Typography — Line Height
+     ======================================== */
+  --line-height-heading: 1.4;
+  --line-height-body: 1.8;
+  --line-height-caption: 1.6;
+
+  /* ========================================
+     Typography — Letter Spacing
+     ======================================== */
+  --letter-spacing-heading: 0.05em;
+  --letter-spacing-body: 0.02em;
+  --letter-spacing-caption: 0.03em;
+
+  /* ========================================
+     Typography — Font Weight
+     ======================================== */
+  --font-weight-light: 300;
+  --font-weight-regular: 400;
+  --font-weight-medium: 500;
+
+  /* ========================================
+     Spacing
+     ======================================== */
+  --spacing-1: 8px;
+  --spacing-2: 16px;
+  --spacing-3: 24px;
+  --spacing-4: 32px;
+  --spacing-6: 48px;
+  --spacing-8: 64px;
+  --spacing-12: 96px;
+
+  /* ========================================
+     Border Radius
+     ======================================== */
+  --radius-none: 0px;
+  --radius-sm: 4px;
+  --radius-md: 8px;
+  --radius-full: 9999px;
+
+  /* ========================================
+     Shadows
+     ======================================== */
+  --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.04);
+  --shadow-md: 0 2px 8px rgba(0, 0, 0, 0.06);
+
+  /* ========================================
+     Transitions
+     ======================================== */
+  --transition-fast: 200ms ease-out;
+  --transition-normal: 300ms ease-out;
+
+  /* ========================================
+     Layout
+     ======================================== */
+  --sidebar-width: 240px;
+  --sidebar-collapsed: 64px;
+  --topbar-height: 64px;
+  --content-max-width: 1200px;
+  --content-padding: 32px;
+
+  /* ========================================
+     Breakpoints
+     ======================================== */
+  --breakpoint-sm: 640px;
+  --breakpoint-md: 768px;
+  --breakpoint-lg: 1024px;
+  --breakpoint-xl: 1280px;
+
+  /* ========================================
+     Icon Sizes
+     ======================================== */
+  --icon-sm: 16px;
+  --icon-md: 20px;
+  --icon-lg: 24px;
+}
